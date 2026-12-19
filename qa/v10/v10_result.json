@@ -1,0 +1,39 @@
+{
+  "pass": true,
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "seconds": 266.6,
+  "test_speed": 2,
+  "final": {
+    "animation": "idle",
+    "chapter": 10,
+    "chars": 17,
+    "decisions": 13,
+    "evidence": 37,
+    "grounded": true,
+    "hits": 0,
+    "id": "ch10_018",
+    "journal": 10,
+    "page": 2,
+    "pages": 2,
+    "phase": "ending",
+    "step": 19,
+    "target": 1224.0,
+    "type": "cutscene",
+    "unlocked": 10,
+    "x": 250.0,
+    "y": 560.0
+  },
+  "save_reload": true,
+  "journal": true
+}

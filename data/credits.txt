@@ -1,0 +1,18 @@
+[center][color=#e0c28b]망국의 장부 · 제1부 회군[/color]
+
+원작 소설 · 기획
+[color=#b3a388](제작사가 출시 전 표기를 확정합니다)[/color]
+
+게임 엔진
+Godot Engine — MIT 라이선스
+godotengine.org/license
+
+글꼴
+Noto CJK — SIL Open Font License 1.1
+
+음악과 효과음
+tools/gen_audio.py로 생성한 자체 합성음
+
+이 작품은 역사적 사건을 바탕으로 쓴 허구입니다.
+1388년 요동 정벌과 위화도 회군, 최영의 패배는 역사이며,
+강윤·손도익·유서련 등 인물 대부분과 대사, 비밀 군량 장부는 창작입니다.[/center]

@@ -1,0 +1,14 @@
+{
+  "version": "0.10",
+  "engine": "Godot 4.5.1",
+  "chapters": 10,
+  "steps": 188,
+  "restored_dialogue_beats": 17,
+  "portraits_new": 6,
+  "npc_sprites_new": 6,
+  "normal_playtime_verified": false,
+  "commercial_complete": false,
+  "portrait_emotions_per_new_character": 1,
+  "npc_animation": "static idle poses",
+  "source": "major-event adaptation, not full novel"
+}

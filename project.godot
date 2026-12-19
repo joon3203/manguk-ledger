@@ -1,0 +1,45 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="망국의 장부 · 제1부 회군"
+config/description="1388년 위화도. 명령을 적는 장부와 사람을 적는 장부, 두 권을 든 서리의 이야기."
+config/version="1.0.0"
+run/main_scene="res://scenes/campaign.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="manguk_ledger"
+config/features=PackedStringArray("4.7")
+boot_splash/bg_color=Color(0.03, 0.04, 0.05, 1)
+boot_splash/show_image=false
+config/icon="res://art/icon.png"
+
+[autoload]
+
+Settings="*res://scripts/autoload/settings.gd"
+Audio="*res://scripts/autoload/audio.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.03, 0.04, 0.05, 1)
